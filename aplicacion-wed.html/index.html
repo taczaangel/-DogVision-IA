@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DogVision IA - Identificador de Razas de Perros</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🐕</span>
+                <span class="logo-text">DogVision IA</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Principal</a></li>
+                <li><a href="historia.html" class="nav-link">Historia</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+   
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    🐶 Descubre la raza de perro qué tienes en casa
+                </h1>
+                <p class="hero-subtitle">
+                    Sube una foto y deja que la inteligencia artificial de AZURE Custom Visión lo analice
+                </p>
+                <p class="hero-description">
+                    Nuestra tecnología de reconocimiento de imágenes, potenciada por Azure Custom Vision,
+                    identifica la raza de tu perro con precisión increíble. ¡Pruébalo ahora!
+                </p>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&h=600&fit=crop" alt="Perros felices" class="floating-image">
+            </div>
+        </div>
+    </section>
+
+    <section class="upload-section">
+        <div class="container">
+            <div class="upload-grid">
+               
+                <div class="upload-panel">
+                    <h2 class="section-title">Analiza tu imagen</h2>
+                    
+                    
+                    <div class="tabs">
+                        <button class="tab-btn active" data-tab="file">
+                            📁 Subir archivo
+                        </button>
+                        <button class="tab-btn" data-tab="url">
+                            🔗 Usar URL
+                        </button>
+                    </div>
+
+                  
+                    <div class="tab-content active" id="file-tab">
+                        <div class="upload-area" id="uploadArea">
+                            <div class="upload-icon">📸</div>
+                            <p class="upload-text">
+                                <strong>Haz clic para subir</strong> o arrastra tu imagen aquí
+                            </p>
+                            <p class="upload-hint">Formatos: JPG, PNG, GIF (máx. 5MB)</p>
+                            <input type="file" id="fileInput" accept="image/*" hidden>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="url-tab">
+    <div class="url-input-container">
+        <label for="urlInput" class="url-label">URL de la imagen:</label>
+        <div class="url-input-wrapper">
+            <input 
+                type="url" 
+                id="urlInput" 
+                class="url-input" 
+                placeholder="https://ejemplo.com/imagen.jpg"
+            >
+            <button id="clearUrlBtn" class="btn-clear-url" style="display: none;">✕</button>
+        </div>
+        <button id="loadUrlBtn" class="btn-secondary">
+            Cargar imagen
+        </button>
+    </div>
+</div>
+
+                 
+                    <div class="preview-container" id="previewContainer">
+                        <div class="preview-header">
+                            <h3>Vista previa</h3>
+                            <button class="btn-remove" id="removeBtn">✕ Eliminar</button>
+                        </div>
+                        <img id="previewImage" src="" alt="Vista previa" class="preview-image">
+                    </div>
+
+                   
+                    <button id="analyzeBtn" class="btn-primary" disabled>
+                        🔍 Analizar imagen
+                    </button>
+                </div>
+
+            
+                <div class="results-panel">
+                    
+                    <div class="results-placeholder" id="resultsPlaceholder">
+                        <div class="placeholder-icon">🐕‍🦺</div>
+                        <h3>Esperando análisis...</h3>
+                        <p>Los resultados aparecerán aquí cuando analices una imagen</p>
+                    </div>
+
+                   
+                    <div class="loading-container" id="loadingContainer">
+                        <div class="loader"></div>
+                        <h3>Analizando con inteligencia artificial...</h3>
+                        <p>Identificando la raza de tu perro</p>
+                    </div>
+
+                    
+                    <div class="results-container" id="resultsContainer">
+                        <div class="results-header">
+                            <h2>Resultados del análisis</h2>
+                            <div class="powered-by">
+                                Powered by <strong>Azure Custom Vision</strong>
+                            </div>
+                        </div>
+                        <div id="predictionsGrid" class="predictions-grid"></div>
+                    </div>
+
+                  
+                    <div class="error-container" id="errorContainer">
+                        <div class="error-icon">⚠️</div>
+                        <h3>Oops! Algo salió mal</h3>
+                        <p id="errorMessage"></p>
+                        <button class="btn-secondary" onclick="resetApp()">
+                            Intentar de nuevo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title-center">¿Por qué usar DogVision AI?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Rápido y preciso</h3>
+                    <p>Resultados en segundos con tecnología de IA de AZURE Custom Visión</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Alta precisión</h3>
+                    <p>Entrenado con miles de imágenes para máxima exactitud</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Seguro y privado</h3>
+                    <p>Tus imágenes son procesadas de forma segura</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 DogVision AI. Todos los derechos reservados.</p>
+            <p>Desarrollado con ❤️ usando Azure Custom Vision</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

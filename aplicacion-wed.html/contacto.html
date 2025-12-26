@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - DogVision AI</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🐕</span>
+                <span class="logo-text">DogVision AI</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Principal</a></li>
+                <li><a href="historia.html" class="nav-link">Historia</a></li>
+                <li><a href="contacto.html" class="nav-link active">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+  
+    <section class="page-hero">
+        <div class="container">
+            <h1 class="page-title">Contáctanos</h1>
+            <p class="page-subtitle">Estamos aquí para ayudarte</p>
+        </div>
+    </section>
+
+ 
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+               
+                <div class="contact-info">
+                    <h2>Información de Contacto</h2>
+                    <p class="contact-intro">
+                        ¿Tienes preguntas, sugerencias o simplemente quieres saludar? 
+                        Nos encantaría saber de ti.
+                    </p>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>angelroytaczaleon@gmail.com</p>
+                            <p>soporte@dogvisionai.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h3>Teléfono</h3>
+                            <p>+51 959 634 347</p>
+                            <p>Lun - Vie: 9:00 AM - 5:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h3>Ubicación</h3>
+                            <p>San Ramón,Chanchamayo, Junín</p>
+                            <p>Perú</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h3>Síguenos</h3>
+                        <div class="social-icons">
+                            <a href="#" class="social-icon">🐦 Twitter</a>
+                            <a href="#" class="social-icon">📘 Facebook</a>
+                            <a href="#" class="social-icon">📷 Instagram</a>
+                            <a href="#" class="social-icon">💼 LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="contact-form-container">
+                    <h2>Envíanos un mensaje</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input 
+                                type="text" 
+                                id="name" 
+                                name="name" 
+                                required
+                                placeholder="Luis Capcha"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                required
+                                placeholder="luisangel@ejemplo.com"
+                            >
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="support">Soporte técnico</option>
+                                <option value="suggestion">Sugerencia</option>
+                                <option value="collaboration">Colaboración</option>
+                                <option value="other">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea 
+                                id="message" 
+                                name="message" 
+                                rows="6" 
+                                required
+                                placeholder="Cuéntanos en qué podemos ayudarte..."
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary">
+                            Enviar mensaje 📤
+                        </button>
+                    </form>
+
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✅</div>
+                        <h3>¡Mensaje enviado!</h3>
+                        <p>Gracias por contactarnos. Te responderemos pronto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title-center">Preguntas Frecuentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3>¿Es gratis usar DogVision AI?</h3>
+                    <p>Sí, nuestra herramienta es completamente gratuita para uso personal.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Qué razas pueden identificar?</h3>
+                    <p>Actualmente reconocemos más de 100 razas de perros diferentes.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Guardan mis imágenes?</h3>
+                    <p>No, las imágenes se procesan temporalmente y no se almacenan.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>¿Funciona con perros mestizos?</h3>
+                    <p>Sí, el sistema identifica las razas más probables presentes en el perro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 DogVision AI. Todos los derechos reservados.</p>
+            <p>Desarrollado con ❤️ usando Azure Custom Vision</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            
+            const form = e.target;
+            const successMessage = document.getElementById('formSuccess');
+            
+            
+            form.style.display = 'none';
+            successMessage.style.display = 'block';
+            
+            
+            setTimeout(() => {
+                form.reset();
+                form.style.display = 'block';
+                successMessage.style.display = 'none';
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
